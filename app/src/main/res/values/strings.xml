@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PRACTICAL</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_settings">Settings</string>
+    <string name="search">Search</string>
+</resources>
